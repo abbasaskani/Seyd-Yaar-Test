@@ -1,4 +1,622 @@
 {
+  "run_id": "main",
+  "generated_at_utc": "2026-12-30T10:29:39.435818Z",
   "ok": false,
-  "note": "placeholder; will be overwritten by pipeline if it runs successfully"
+  "missing": [
+    "latest/meta.json",
+    "runs/main/auto/skipjack/20261228_0000Z/pcatch_ensemble_f32.bin",
+    "runs/main/auto/skipjack/20261228_0000Z/phab_f32.bin",
+    "runs/main/auto/skipjack/20261228_0000Z/pops_f32.bin",
+    "runs/main/auto/skipjack/20261228_0000Z/front_f32.bin",
+    "runs/main/auto/yellowfin/20261228_0000Z/pcatch_ensemble_f32.bin",
+    "runs/main/auto/yellowfin/20261228_0000Z/phab_f32.bin",
+    "runs/main/auto/yellowfin/20261228_0000Z/pops_f32.bin",
+    "runs/main/auto/yellowfin/20261228_0000Z/front_f32.bin"
+  ],
+  "provider_status": [
+    {
+      "timestamp": "2026-12-28T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-28T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-28T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-28T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-29T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-29T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-29T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-30T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-30T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-30T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-31T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-31T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2026-12-31T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-01T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-01T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-01T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-02T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-02T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-02T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-02T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-03T00:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-03T06:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-03T12:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-03T18:00:00+00:00",
+      "skipped": true,
+      "reason": "already_exists_complete_schema"
+    },
+    {
+      "timestamp": "2027-01-04T00:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-04T00:00:00+00:00",
+        "chl": "2027-01-04T00:00:00+00:00",
+        "ssh": "2027-01-04T00:00:00+00:00",
+        "currents": "2027-01-04T00:00:00+00:00",
+        "waves": "2027-01-04T00:00:00+00:00",
+        "sss": "2027-01-04T00:00:00+00:00",
+        "mld": "2027-01-04T00:00:00+00:00",
+        "o2": "2027-01-04T00:00:00+00:00",
+        "npp": "2027-01-04T00:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270104T000000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270104T000000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270104T000000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270104T000000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270104T000000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270104T000000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270104T000000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270104T000000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270104T000000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-04T06:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-04T06:00:00+00:00",
+        "chl": "2027-01-04T06:00:00+00:00",
+        "ssh": "2027-01-04T06:00:00+00:00",
+        "currents": "2027-01-04T06:00:00+00:00",
+        "waves": "2027-01-04T06:00:00+00:00",
+        "sss": "2027-01-04T06:00:00+00:00",
+        "mld": "2027-01-04T06:00:00+00:00",
+        "o2": "2027-01-04T06:00:00+00:00",
+        "npp": "2027-01-04T06:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270104T060000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270104T060000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270104T060000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270104T060000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270104T060000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270104T060000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270104T060000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270104T060000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270104T060000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-04T12:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-04T12:00:00+00:00",
+        "chl": "2027-01-04T12:00:00+00:00",
+        "ssh": "2027-01-04T12:00:00+00:00",
+        "currents": "2027-01-04T12:00:00+00:00",
+        "waves": "2027-01-04T12:00:00+00:00",
+        "sss": "2027-01-04T12:00:00+00:00",
+        "mld": "2027-01-04T12:00:00+00:00",
+        "o2": "2027-01-04T12:00:00+00:00",
+        "npp": "2027-01-04T12:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270104T120000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270104T120000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270104T120000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270104T120000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270104T120000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270104T120000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270104T120000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270104T120000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270104T120000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-04T18:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-04T18:00:00+00:00",
+        "chl": "2027-01-04T18:00:00+00:00",
+        "ssh": "2027-01-04T18:00:00+00:00",
+        "currents": "2027-01-04T18:00:00+00:00",
+        "waves": "2027-01-04T18:00:00+00:00",
+        "sss": "2027-01-04T18:00:00+00:00",
+        "mld": "2027-01-04T18:00:00+00:00",
+        "o2": "2027-01-04T18:00:00+00:00",
+        "npp": "2027-01-04T18:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270104T180000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270104T180000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270104T180000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270104T180000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270104T180000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270104T180000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270104T180000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270104T180000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270104T180000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-05T00:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-05T00:00:00+00:00",
+        "chl": "2027-01-05T00:00:00+00:00",
+        "ssh": "2027-01-05T00:00:00+00:00",
+        "currents": "2027-01-05T00:00:00+00:00",
+        "waves": "2027-01-05T00:00:00+00:00",
+        "sss": "2027-01-05T00:00:00+00:00",
+        "mld": "2027-01-05T00:00:00+00:00",
+        "o2": "2027-01-05T00:00:00+00:00",
+        "npp": "2027-01-05T00:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270105T000000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270105T000000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270105T000000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270105T000000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270105T000000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270105T000000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270105T000000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270105T000000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270105T000000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-05T06:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-05T06:00:00+00:00",
+        "chl": "2027-01-05T06:00:00+00:00",
+        "ssh": "2027-01-05T06:00:00+00:00",
+        "currents": "2027-01-05T06:00:00+00:00",
+        "waves": "2027-01-05T06:00:00+00:00",
+        "sss": "2027-01-05T06:00:00+00:00",
+        "mld": "2027-01-05T06:00:00+00:00",
+        "o2": "2027-01-05T06:00:00+00:00",
+        "npp": "2027-01-05T06:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270105T060000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270105T060000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270105T060000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270105T060000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270105T060000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270105T060000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270105T060000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270105T060000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270105T060000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-05T12:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-05T12:00:00+00:00",
+        "chl": "2027-01-05T12:00:00+00:00",
+        "ssh": "2027-01-05T12:00:00+00:00",
+        "currents": "2027-01-05T12:00:00+00:00",
+        "waves": "2027-01-05T12:00:00+00:00",
+        "sss": "2027-01-05T12:00:00+00:00",
+        "mld": "2027-01-05T12:00:00+00:00",
+        "o2": "2027-01-05T12:00:00+00:00",
+        "npp": "2027-01-05T12:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270105T120000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270105T120000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270105T120000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270105T120000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270105T120000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270105T120000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270105T120000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270105T120000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270105T120000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-05T18:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-05T18:00:00+00:00",
+        "chl": "2027-01-05T18:00:00+00:00",
+        "ssh": "2027-01-05T18:00:00+00:00",
+        "currents": "2027-01-05T18:00:00+00:00",
+        "waves": "2027-01-05T18:00:00+00:00",
+        "sss": "2027-01-05T18:00:00+00:00",
+        "mld": "2027-01-05T18:00:00+00:00",
+        "o2": "2027-01-05T18:00:00+00:00",
+        "npp": "2027-01-05T18:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270105T180000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270105T180000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270105T180000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270105T180000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270105T180000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270105T180000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270105T180000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270105T180000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270105T180000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-06T00:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-06T00:00:00+00:00",
+        "chl": "2027-01-06T00:00:00+00:00",
+        "ssh": "2027-01-06T00:00:00+00:00",
+        "currents": "2027-01-06T00:00:00+00:00",
+        "waves": "2027-01-06T00:00:00+00:00",
+        "sss": "2027-01-06T00:00:00+00:00",
+        "mld": "2027-01-06T00:00:00+00:00",
+        "o2": "2027-01-06T00:00:00+00:00",
+        "npp": "2027-01-06T00:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270106T000000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270106T000000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270106T000000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270106T000000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270106T000000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270106T000000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270106T000000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270106T000000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270106T000000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-06T06:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-06T06:00:00+00:00",
+        "chl": "2027-01-06T06:00:00+00:00",
+        "ssh": "2027-01-06T06:00:00+00:00",
+        "currents": "2027-01-06T06:00:00+00:00",
+        "waves": "2027-01-06T06:00:00+00:00",
+        "sss": "2027-01-06T06:00:00+00:00",
+        "mld": "2027-01-06T06:00:00+00:00",
+        "o2": "2027-01-06T06:00:00+00:00",
+        "npp": "2027-01-06T06:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270106T060000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270106T060000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270106T060000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270106T060000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270106T060000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270106T060000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270106T060000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270106T060000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270106T060000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-06T12:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-06T12:00:00+00:00",
+        "chl": "2027-01-06T12:00:00+00:00",
+        "ssh": "2027-01-06T12:00:00+00:00",
+        "currents": "2027-01-06T12:00:00+00:00",
+        "waves": "2027-01-06T12:00:00+00:00",
+        "sss": "2027-01-06T12:00:00+00:00",
+        "mld": "2027-01-06T12:00:00+00:00",
+        "o2": "2027-01-06T12:00:00+00:00",
+        "npp": "2027-01-06T12:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270106T120000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270106T120000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270106T120000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270106T120000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270106T120000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270106T120000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270106T120000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270106T120000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270106T120000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-06T18:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-06T18:00:00+00:00",
+        "chl": "2027-01-06T18:00:00+00:00",
+        "ssh": "2027-01-06T18:00:00+00:00",
+        "currents": "2027-01-06T18:00:00+00:00",
+        "waves": "2027-01-06T18:00:00+00:00",
+        "sss": "2027-01-06T18:00:00+00:00",
+        "mld": "2027-01-06T18:00:00+00:00",
+        "o2": "2027-01-06T18:00:00+00:00",
+        "npp": "2027-01-06T18:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270106T180000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270106T180000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270106T180000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270106T180000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270106T180000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270106T180000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270106T180000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270106T180000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270106T180000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-07T00:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-07T00:00:00+00:00",
+        "chl": "2027-01-07T00:00:00+00:00",
+        "ssh": "2027-01-07T00:00:00+00:00",
+        "currents": "2027-01-07T00:00:00+00:00",
+        "waves": "2027-01-07T00:00:00+00:00",
+        "sss": "2027-01-07T00:00:00+00:00",
+        "mld": "2027-01-07T00:00:00+00:00",
+        "o2": "2027-01-07T00:00:00+00:00",
+        "npp": "2027-01-07T00:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270107T000000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270107T000000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270107T000000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270107T000000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270107T000000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270107T000000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270107T000000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270107T000000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270107T000000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-07T06:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-07T06:00:00+00:00",
+        "chl": "2027-01-07T06:00:00+00:00",
+        "ssh": "2027-01-07T06:00:00+00:00",
+        "currents": "2027-01-07T06:00:00+00:00",
+        "waves": "2027-01-07T06:00:00+00:00",
+        "sss": "2027-01-07T06:00:00+00:00",
+        "mld": "2027-01-07T06:00:00+00:00",
+        "o2": "2027-01-07T06:00:00+00:00",
+        "npp": "2027-01-07T06:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270107T060000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270107T060000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270107T060000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270107T060000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270107T060000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270107T060000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270107T060000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270107T060000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270107T060000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-07T12:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-07T12:00:00+00:00",
+        "chl": "2027-01-07T12:00:00+00:00",
+        "ssh": "2027-01-07T12:00:00+00:00",
+        "currents": "2027-01-07T12:00:00+00:00",
+        "waves": "2027-01-07T12:00:00+00:00",
+        "sss": "2027-01-07T12:00:00+00:00",
+        "mld": "2027-01-07T12:00:00+00:00",
+        "o2": "2027-01-07T12:00:00+00:00",
+        "npp": "2027-01-07T12:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270107T120000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270107T120000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270107T120000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270107T120000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270107T120000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270107T120000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270107T120000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270107T120000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270107T120000.nc"
+      },
+      "warnings": []
+    },
+    {
+      "timestamp": "2027-01-07T18:00:00+00:00",
+      "provider": "copernicusmarine",
+      "ok": true,
+      "errors": [],
+      "resolved_times": {
+        "sst": "2027-01-07T18:00:00+00:00",
+        "chl": "2027-01-07T18:00:00+00:00",
+        "ssh": "2027-01-07T18:00:00+00:00",
+        "currents": "2027-01-07T18:00:00+00:00",
+        "waves": "2027-01-07T18:00:00+00:00",
+        "sss": "2027-01-07T18:00:00+00:00",
+        "mld": "2027-01-07T18:00:00+00:00",
+        "o2": "2027-01-07T18:00:00+00:00",
+        "npp": "2027-01-07T18:00:00+00:00"
+      },
+      "nc_paths": {
+        "sst": "backend/.seydyaar_tmp/sst_20270107T180000.nc",
+        "chl": "backend/.seydyaar_tmp/chl_20270107T180000.nc",
+        "ssh": "backend/.seydyaar_tmp/ssh_20270107T180000.nc",
+        "currents": "backend/.seydyaar_tmp/currents_20270107T180000.nc",
+        "waves": "backend/.seydyaar_tmp/waves_20270107T180000.nc",
+        "sss": "backend/.seydyaar_tmp/sss_20270107T180000.nc",
+        "mld": "backend/.seydyaar_tmp/mld_20270107T180000.nc",
+        "o2": "backend/.seydyaar_tmp/o2_20270107T180000.nc",
+        "npp": "backend/.seydyaar_tmp/npp_20270107T180000.nc"
+      },
+      "warnings": []
+    }
+  ]
 }
